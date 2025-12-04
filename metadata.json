@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GuardianLink - Crash Detection System",
+  "description": "A real-time vehicle monitoring dashboard that connects with Arduino/GSM modules to detect accidents and provide AI-powered assistance using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
